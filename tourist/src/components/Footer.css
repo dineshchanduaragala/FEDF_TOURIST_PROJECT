@@ -1,0 +1,35 @@
+/* Footer.css */
+
+/* Footer base styling */
+footer {
+  background-color: #1d3557;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  z-index: 1000;
+  box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Footer hover animation (optional subtle effect) */
+footer p {
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+footer p:hover {
+  color: #ffb703;
+}
+
+/* Responsive adjustment for small screens */
+@media screen and (max-width: 768px) {
+  footer {
+    font-size: 13px;
+    padding: 10px 0;
+  }
+}

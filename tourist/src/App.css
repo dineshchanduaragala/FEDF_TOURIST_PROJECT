@@ -1,0 +1,860 @@
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* Containers */
+.container {
+  padding: 80px 20px 100px 20px; /* top for navbar, bottom for footer */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1d3557;
+  padding: 8px 25px;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar h1 {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+}
+
+.navbar a {
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  transition: background 0.3s;
+  font-size: 15px;
+}
+
+.navbar a:hover {
+  background-color: #457b9d;
+}
+
+/* ===========================
+   SCROLL TEXT (TOP NOTICE)
+=========================== */
+.scroll-text {
+  color: #fa0606;
+  font-size: 14px;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  animation: scroll-left 15s linear infinite;
+  width: 100%;
+  font-weight: bold;
+  text-align: center;
+  text-shadow: 1px 1px 2px black;
+}
+
+@keyframes scroll-left {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+.hero {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat;
+  background-size: cover;
+  background-position: top center;
+  color: white;
+  text-align: center;
+  padding: 150px 20px;
+  border-radius: 0 0 40px 40px;
+}
+
+.hero-content {
+  max-width: 700px;
+  margin: 0 auto;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Buttons in Hero */
+.btn-primary {
+  background-color: #ff7b00;
+  color: #fff;
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(255, 123, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #e56b00;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 123, 0, 0.5);
+}
+
+.btn-secondary {
+  background-color: #007bff;
+  color: #fff;
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #005fcc;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 123, 255, 0.5);
+}
+
+/* Simple fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+   ATTRACTIONS (HOME SECTION)
+=========================== */
+.attractions {
+  padding: 50px 0;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.attraction-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.attraction-card {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 350px;
+  transition: transform 0.3s;
+}
+
+.attraction-card:hover {
+  transform: scale(1.05);
+}
+
+.attraction-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.attraction-card h3 {
+  margin: 15px 0 5px;
+  color: #1d3557;
+}
+
+.attraction-card p {
+  padding: 0 15px 20px;
+  color: #555;
+}
+
+.see-more {
+  margin-top: 30px;
+}
+
+.btn {
+  background-color: #0077ff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #005fcc;
+}
+
+/* ===========================
+   LOGIN & SIGNUP PAGE
+=========================== */
+.login-page,
+.signup-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 60px);
+  background: linear-gradient(135deg, #457b9d, #1d3557);
+  padding: 20px;
+}
+
+.login-card,
+.signup-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  width: 350px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.login-card:hover,
+.signup-card:hover {
+  transform: translateY(-5px);
+}
+
+.login-card h2,
+.signup-card h2 {
+  margin-bottom: 10px;
+  color: #1d3557;
+}
+
+.login-card input,
+.signup-card input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.login-card input:focus,
+.signup-card input:focus {
+  border-color: #457b9d;
+  outline: none;
+}
+
+.login-card .btn,
+.signup-card .btn {
+  width: 100%;
+  background-color: #457b9d;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-card .btn:hover,
+.signup-card .btn:hover {
+  background-color: #1d3557;
+}
+
+.signup-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.signup-text a {
+  color: #457b9d;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+  background: #1d3557;
+  color: white;
+  text-align: center;
+  padding: 12px 0;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  z-index: 1000;
+  font-size: 14px;
+}
+
+/* ===========================
+   HOMESTAYS PAGE
+=========================== */
+.homestays {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.homestays h2 {
+  font-size: 2rem;
+  color: #1d3557;
+  margin-bottom: 30px;
+}
+
+.homestay-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.homestay-card {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 350px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.homestay-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.homestay-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.homestay-info {
+  padding: 12px;
+  text-align: left;
+}
+
+.homestay-info h3 {
+  font-size: 1.1rem;
+  color: #1d3557;
+  margin-bottom: 6px;
+}
+
+.homestay-info p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.homestay-info .price {
+  font-weight: 600;
+  color: #ff7b00;
+  margin-bottom: 10px;
+}
+
+.homestay-info .btn {
+  background-color: #457b9d;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.homestay-info .btn:hover {
+  background-color: #1d3557;
+  transform: scale(1.05);
+}
+
+/* ===========================
+   HOST DASHBOARD
+=========================== */
+.host-dashboard {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.host-dashboard h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1d3557;
+  margin-bottom: 30px;
+}
+
+.add-homestay {
+  padding: 20px;
+  background-color: #fff8f0;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(255, 123, 0, 0.2);
+  margin-bottom: 40px;
+}
+
+.add-homestay h3 {
+  font-size: 1.6rem;
+  color: #ff7b00;
+  margin-bottom: 15px;
+}
+
+.add-homestay form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.add-homestay input {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.add-homestay .btn-primary {
+  width: 150px;
+  padding: 10px 0;
+  align-self: flex-start;
+  background-color: #ff7b00;
+  color: white;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-homestay .btn-primary:hover {
+  background-color: #e56b00;
+  transform: translateY(-2px);
+}
+
+.homestay-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.homestay-card h3 {
+  font-size: 1.4rem;
+  color: #1d3557;
+  margin-bottom: 8px;
+}
+
+.homestay-card p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.card-buttons {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+}
+
+.btn-danger:hover {
+  background-color: #a71d2a;
+}
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  overflow-x: hidden; /* prevent side scroll issue */
+}
+
+.container {
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+.btn,
+.btn-primary,
+.btn-secondary {
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #0077cc;
+  color: white;
+  padding: 10px 20px;
+}
+
+.btn-primary:hover {
+  background-color: #005fa3;
+}
+
+.btn-secondary {
+  background-color: #ff7b00;
+  color: white;
+  padding: 10px 20px;
+}
+
+.btn-secondary:hover {
+  background-color: #e56b00;
+}
+
+/* ===========================
+   SCROLLING TEXT
+=========================== */
+.scroll-text {
+  text-align: center;
+  color: red;
+  font-weight: 600;
+  margin-top: 10px;
+  margin-bottom: -10px;
+  animation: scrollText 10s linear infinite;
+  position: relative;
+}
+
+@keyframes scrollText {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+.hero {
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+  background-size: cover;
+  background-position: center;
+  height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.hero-content {
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* ===========================
+   ATTRACTIONS & HOMESTAY GRID
+=========================== */
+.homestay-grid,
+.attraction-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 24px;
+  padding: 20px;
+}
+
+.homestay-card,
+.attraction-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 300px;
+  padding: 15px;
+  transition: all 0.3s ease;
+}
+
+.homestay-card:hover,
+.attraction-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.homestay-card img,
+.attraction-card img {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* ===========================
+   HOST DASHBOARD
+=========================== */
+.host-dashboard {
+  padding: 40px 20px 100px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.host-dashboard h2 {
+  text-align: center;
+  color: #1d3557;
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+}
+
+.host-subtitle {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Add Homestay Form */
+.add-homestay {
+  background-color: #fff8f0;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(255, 123, 0, 0.2);
+  margin-bottom: 40px;
+}
+
+.add-homestay h3 {
+  color: #ff7b00;
+  margin-bottom: 15px;
+}
+
+.add-homestay form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.add-homestay input {
+  flex: 1 1 250px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.add-homestay .btn-primary {
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-color: #ff7b00;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.add-homestay .btn-primary:hover {
+  background-color: #e56b00;
+}
+
+/* Homestay List */
+.homestay-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 25px;
+}
+
+.homestay-card {
+  width: 280px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 15px;
+  transition: all 0.3s ease;
+}
+
+.homestay-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.homestay-card img {
+  width: 100%;
+  height: 160px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.card-buttons {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btn-danger:hover {
+  background-color: #a71d2a;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+  background-color: #1d3557;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin-top: 40px;
+  border-radius: 20px 20px 0 0;
+  animation: fadeUp 1.5s ease-in;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+@media screen and (max-width: 768px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .homestay-card,
+  .attraction-card {
+    width: 45%;
+  }
+
+  .add-homestay {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .homestay-card,
+  .attraction-card {
+    width: 90%;
+  }
+
+  .homestay-card img,
+  .attraction-card img {
+    height: 140px;
+  }
+}
